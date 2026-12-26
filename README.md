@@ -28,4 +28,4 @@ From-scratch **LoRA** plus a live **NVIDIA A100-40GB** QLoRA run on `DeepSeek-V2
 
 ## For Agents
 
-👉 Read **[AGENT_REPLICATE.md](./AGENT_REPLICATE.md)** for exact hardware prerequisites, install commands, local tests, GPU scripts, and file layout.
+Read **[AGENT_REPLICATE.md](./AGENT_REPLICATE.md)** for exact hardware prerequisites, install commands, local tests, GPU scripts, and file layout.
